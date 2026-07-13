@@ -1,0 +1,27 @@
+# Astro build output and generated files
+dist/
+.astro/
+
+# Dependencies
+node_modules/
+
+# Logs
+.astro-dev.stderr.log
+.astro-dev.stdout.log
+*.log
+npm-debug.log*
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
